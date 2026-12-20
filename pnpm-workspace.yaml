@@ -25,8 +25,15 @@ overrides:
   # A configuração do Metro acompanha a versão do React Native usada pelo Expo.
   '@react-native/metro-config': 0.88.1
   # GHSA-g3hv-75wg-m249. Remover quando os consumidores aceitarem minimatch 11.
-  '@expo/fingerprint>minimatch@10': 11.0.9
-  '@typescript-eslint/typescript-estree>minimatch@10': 11.0.9
+  '@expo/fingerprint>minimatch@10': '>=11.0.10'
+  '@typescript-eslint/typescript-estree>minimatch@10': '>=11.0.10'
+  'minimatch@>=11.0.6 <=11.0.9': '>=11.0.10'
+  'cross-spawn@>=7.0.0 <7.1.1': '>=7.1.1'
+  'ws@8': '>=8.23.0'
+  'ws@7': '^7.5.14'
+  'semver@>=7.0.0 <7.8.6': '>=7.8.6'
+  'semver@6': '^6.3.2'
+  'terser@>=5.0.0 <5.51.3': '>=5.51.3'
 
 patchedDependencies:
   react-native-filament@1.11.0: patches/react-native-filament@1.11.0.patch
