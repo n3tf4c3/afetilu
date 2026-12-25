@@ -1,0 +1,2 @@
+# Os patches do pnpm precisam de LF: com CRLF, o pnpm recusa o arquivo no Windows.
+patches/*.patch text eol=lf

@@ -6,7 +6,7 @@
   "build": {
     "base": {
       "node": "24.22.3",
-      "pnpm": "12.4.2"
+      "pnpm": "12.10.0"
     },
     "development": {
       "extends": "base",
